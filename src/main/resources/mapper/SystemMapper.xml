@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.batchproject.mapper.SystemMapper">
+
+    <!--
+      Oracle DB 현재 시간을 문자열로 조회하는 SQL입니다.
+      예시 결과: 2026-04-16 15:30:12
+    -->
+    <select id="selectCurrentTime" resultType="string">
+        SELECT TO_CHAR(SYSTIMESTAMP, 'YYYY-MM-DD HH24:MI:SS')
+        FROM DUAL
+    </select>
+</mapper>
